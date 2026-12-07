@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #ffffff;
+  --color-soft: #eef4fb;
+  --color-ink: #0d1b2a;
+  --color-mute: #4a6680;
+  --color-line: #c8ddf0;
+  --color-sage: #2563eb;
+  --color-sage-d: #1d4ed8;
+  --color-onink: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0d1b2a;
+    --color-soft: #132236;
+    --color-ink: #e8f1fb;
+    --color-mute: #7aa3c8;
+    --color-line: #1e3450;
+    --color-sage: #3b82f6;
+    --color-sage-d: #60a5fa;
+    --color-onink: #0d1b2a;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--color-bg);
+  --color-soft: var(--color-soft);
+  --color-ink: var(--color-ink);
+  --color-mute: var(--color-mute);
+  --color-line: var(--color-line);
+  --color-sage: var(--color-sage);
+  --color-sage-d: var(--color-sage-d);
+  --color-onink: var(--color-onink);
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+}
+
+@theme {
+  --animate-swing: swing 5s ease-in-out infinite;
+  --animate-marquee: marquee 30s linear infinite;
+  --animate-hang: hang 1.4s ease-in-out infinite;
+  --animate-pop: pop 0.3s ease-out;
+  --animate-fade-up: fade-up 0.7s ease-out both;
+  --animate-fade-in: fade-in 0.6s ease-out both;
+  --animate-slide-left: slide-left 0.6s ease-out both;
+  --animate-slide-right: slide-right 0.6s ease-out both;
+  --animate-float: float 4s ease-in-out infinite;
+  --animate-shimmer: shimmer 2.2s linear infinite;
+  --animate-scale-in: scale-in 0.5s ease-out both;
+
+  @keyframes swing {
+    0%,
+    100% {
+      transform: perspective(800px) rotateZ(5deg) rotateY(-14deg);
+    }
+    50% {
+      transform: perspective(800px) rotateZ(-4deg) rotateY(14deg);
+    }
+  }
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes hang {
+    0%,
+    100% {
+      transform: rotate(-9deg);
+    }
+    50% {
+      transform: rotate(9deg);
+    }
+  }
+
+  @keyframes pop {
+    from {
+      opacity: 0;
+      transform: scale(0.94) translateY(12px);
+    }
+  }
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(28px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slide-left {
+    from {
+      opacity: 0;
+      transform: translateX(-32px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes slide-right {
+    from {
+      opacity: 0;
+      transform: translateX(32px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  @keyframes shimmer {
+    from {
+      background-position: -200% center;
+    }
+    to {
+      background-position: 200% center;
+    }
+  }
+
+  @keyframes scale-in {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 68px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  cursor: auto;
+}
+
+*, *::before, *::after {
+  cursor: inherit;
+}
+
+/* Smooth accordion animation untuk FAQ */
+details > p {
+  overflow: hidden;
+}
+
+/* Shimmer gradient untuk loading state */
+.shimmer-text {
+  background: linear-gradient(
+    90deg,
+    var(--color-ink) 0%,
+    var(--color-sage) 50%,
+    var(--color-ink) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s linear infinite;
+}
+
+/* ── Teks selalu kontras — pastikan mute tidak terlalu pudar ── */
+.text-mute {
+  color: var(--color-mute);
+}
