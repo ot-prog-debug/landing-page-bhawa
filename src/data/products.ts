@@ -2,8 +2,8 @@ import type { Product } from "@/types";
 
 export const PRODUCTS: Product[] = [
   {
-    id: "2020-jeans",
-    name: "2020 Jeans",
+    id: "zozo-jeans",
+    name: "Zozo-jeans",
     category: "celana",
     size: "-",
     condition: "10/10",
@@ -24,8 +24,8 @@ export const PRODUCTS: Product[] = [
     sold: false,
   },
   {
-    id: "celana-kain-coklat",
-    name: "Celana Kain Coklat",
+    id: "celana-jeans-dmjee",
+    name: "celana-jeans-DMJEE",
     category: "celana",
     size: "-",
     condition: "8/10",
@@ -67,8 +67,8 @@ export const PRODUCTS: Product[] = [
     sold: false,
   },
   {
-    id: "dress-coklat",
-    name: "Dress Coklat",
+    id: "dress-isolaine",
+    name: "dress-isoLaine",
     category: "dress",
     size: "-",
     condition: "10/10",
@@ -89,13 +89,13 @@ export const PRODUCTS: Product[] = [
     sold: false,
   },
   {
-    id: "dress-merah",
-    name: "Dress Merah",
-    category: "dress",
-    size: "S",
-    condition: "9/10",
+    id: "blouse-corniche",
+    name: "Blouse-Corniche",
+    category: "baju",
+    size: "-",
+    condition: "10/10",
     minus: ["-"],
-    price: 90000,
+    price: 30000,
     color: "#c0404a",
     image: "/img/dress_merah/dressmerah_display.jpg",
     images: [
@@ -105,8 +105,9 @@ export const PRODUCTS: Product[] = [
       "/img/dress_merah/dressmerah3.jpg",
     ],
     measurements: {
-      lebarDada: "88 cm",
-      panjangPakaian: "108 cm",
+      lebarDada: "79 cm",
+      panjangPakaian: "68,5 cm",
+      panjangLengan: "61,6",
     },
     sold: false,
   },
@@ -227,7 +228,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "kemeja-toko",
-    name: "Kemeja Toko",
+    name: "Kemeja To-ko",
     category: "baju",
     size: "-",
     condition: "10/10",

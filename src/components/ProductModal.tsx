@@ -81,7 +81,7 @@ function InfoRow({ label, value, highlight }: { label: string; value: string; hi
 function ProductInfo({ product }: { product: Product }) {
   const { category, condition, minus, measurements, price } = product;
   const m = measurements ?? {};
-  const formattedPrice = formatRupiah(price);
+  const formattedPrice = formatRupiah(price) + " (nego)";
   const minusText = minus.filter((x) => x !== "-").join(", ") || "Tidak ada";
 
   const rows = (() => {

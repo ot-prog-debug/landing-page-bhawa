@@ -104,7 +104,8 @@ export function ProductCard({ product, index, onSelect }: ProductCardProps) {
             Kondisi {product.condition}
           </span>
           <span className="mt-1.5 text-[0.95rem] font-bold text-sage">
-            {formatRupiah(product.price)}
+            {formatRupiah(product.price)}{" "}
+            <span className="font-normal text-mute text-xs">(nego)</span>
           </span>
         </div>
       </button>
